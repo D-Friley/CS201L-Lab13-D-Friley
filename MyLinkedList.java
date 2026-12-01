@@ -90,7 +90,7 @@ public class MyLinkedList<E>{
 
     public E set(int index, E e) {
         // Left as an exercise
-        if (size == 0 || index < 0 || index > size) {
+        if (size == 0 || index < 0 || index >= size) {
         return null;
         }
         Node<E> current = head;
